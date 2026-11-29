@@ -25,7 +25,7 @@ jobs:
     - name: Deploy to neocities
       uses: bcomnes/deploy-to-neocities@v3
       with:
-        api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
+        api_key: ${{ secrets.NEOCITIES_API_TOKEN_NUGGETS_ARCHIVE }}
         cleanup: true
         dist_dir: nuggets-wurld-main-folder
         neocities_supporter: true # set this to true if you have a supporter account and want to bypass unsuported files filter.
